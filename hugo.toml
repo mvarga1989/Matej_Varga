@@ -1,13 +1,11 @@
 baseurl = "https://mvarga1989.github.io/Matej_Varga/"
 title = "Matej Varga"
 theme = "hugo-coder"
-languagecode = "en"
+locale = "en"
 defaultcontentlanguage = "en"
 enableEmoji = true
 
-paginate = 20
 
-disqusShortname = "MAVA"
 
 enableGitInfo = true
 
@@ -16,7 +14,7 @@ style = "github-dark"
 
 [params]
   author = "Matej Varga, MSc, PhD"
-  info = "scientist  | lecturer  <br />  geodesist | geomatics engineer"
+  info = ["geodesist | geomatics engineer", "consultant | lecturer"]
   description = "Matej Varga"
   keywords = "geodesy,geomatics,geospatial,engineering"
   avatarurl = "images/avatar1.png"
@@ -58,6 +56,11 @@ style = "github-dark"
   icon = "fa-brands fa-linkedin fa-2x"
   weight = 3
   url = "https://www.linkedin.com/in/vargamatej"
+[[params.social]]
+  name = "ORCID"
+  icon = "fa-brands fa-orcid fa-2x"
+  weight = 3
+  url = "https://orcid.org/0000-0002-3453-169X"
 [[params.social]]
   name = "Researchgate"
   icon = "fa-brands fa-researchgate  fa-2x"
@@ -101,10 +104,10 @@ style = "github-dark"
   name = "Linktree"
   weight = 20
   url = "https://mvarga1989.github.io/mvarga1989_linktree/"
-[[menu.main]]
-  name = "CV"
-  weight = 10
-  url="cv/"
+#[[menu.main]]
+#  name = "CV"
+#  weight = 10
+#  url="cv/"
 [[menu.main]]
   name = "Contact"
   weight = 100
@@ -178,3 +181,9 @@ style = "github-dark"
 
 [markup.goldmark.renderer]
 unsafe = true
+
+[pagination]
+  pagerSize = 20
+
+[services.disqus]
+  shortname = "MAVA"

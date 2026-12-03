@@ -47,18 +47,28 @@ author]{.underline} and/or [presenter]{.underline}.\* --->
     into the FCC tunnel.*** Deliverable IGP-AA-2.3. CHART project
     FCC-Geodesy IGP-AA-2.
 
-4.  **Varga, M.**, Wieser, A. (2022): ***Conceptual design
+4.  **Varga, M.**, \... (2023): ***Concept of the Swiss national geomagnetic
+    networks.*** Report CH-GEOMAG-1, Federal Office of Topography
+    swisstopo.
+
+5.  **Varga, M.**, Wieser, A. (2022): ***Conceptual design
     report for the establishment of a surface geodetic reference network
     including control baseline.*** Deliverable IGP-AA-2.2. CHART project
     FCC-Geodesy IGP-AA-2.
 
-5.  **Varga, M.**, Wieser, A. (2021): ***Proposition of
+6.  **Varga, M.**, Wieser, A. (2021): ***Proposition of
     Coordinate Reference Systems for FCC.*** Deliverable IGP-AA-2.1.
     CHART project FCC-Geodesy IGP-AA-2.
 
 ## **Articles in international journals**
 
-1.  [Tomaštík, J.], **Varga, M.**, Everett, T. (2024).
+1.  [Wang, Z.], Huang, S., Butt, J. A., Cai, Y., **Varga, M.**, Wieser, A.
+    (2025): ***Cross-modal feature fusion for robust point cloud
+    registration with ambiguous geometry***. ISPRS Journal of
+    Photogrammetry and Remote Sensing.
+    [](https://doi.org/10.48550/arXiv.2505.13088)
+
+2.  [Tomaštík, J.], **Varga, M.**, Everett, T. (2024).
     ***Raw GNSS data collected using smartphones and low-cost receiver
     under optimal and sub-optimal conditions***. Data in Brief, 110148.
     [](https://doi.org/10.1016/j.dib.2024.110148)
@@ -208,7 +218,14 @@ author]{.underline} and/or [presenter]{.underline}.\* --->
 
 ## **International and national oral presentations, conference proceeding papers and posters**
 
-1.  [Wieser, A.], **Varga, M.** (2022): ***Coordinate
+1.  **Varga, M.**, Patankar, Y., Grossenbacher, N. (2024): ***A 3D Model
+    with Extended Reality of Lausanne Cathedral***. SIG 2024.
+
+2.  **[Varga, M.]** (2023): ***Concept development of the Swiss national
+    geomagnetic networks***. 21st Swiss Geoscience Meeting, Mendrisio,
+    Switzerland. [](http://tiny.cc/delfvz)
+
+3.  [Wieser, A.], **Varga, M.** (2022): ***Coordinate
     Reference Challenges for a potential FCC***. Swisstopo Colloquium.
     [](https://www.swisstopo.admin.ch/content/events/de/swisstopo-internet/events2022/colloquium-21-22/20220128/_jcr_content/contentPar/downloadlist/downloadItems/374_1643969430461.download/20220128a_AW-FCCGeodesy.pdf)
 
@@ -415,7 +432,12 @@ author]{.underline} and/or [presenter]{.underline}.\* --->
 
 ## **Presentations and other contributions**
 
-1.  **[Varga M.]** (2022): ***Coordinate Reference and
+1.  **[Varga M.]** (2023): ***Concept for calibration, control, and tests
+    of the geodetic equipment along with the description of the required
+    facilities for FCC, Overview & Discussion***. CERN Geodetic Advisory
+    Board.
+
+2.  **[Varga M.]** (2022): ***Coordinate Reference and
     Networks***. Oral presentation on CERN FCC Week 2022.
     [](https://indico.cern.ch/event/1064327/contributions/4888555/attachments/2454403/4206458/20220701_FCCweek_MV.pdf)
 

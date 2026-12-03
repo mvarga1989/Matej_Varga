@@ -15,18 +15,18 @@ STXihei,"华文细黑",
 SimSun,"宋体",
 Heiti,"黑体",
 sans-serif;
-$code-font-family: SFMono-Regular,
+$code-font-family: "SF Mono",
 Consolas,
 Liberation Mono,
 Menlo,
 monospace;
 
 // Colors
-$bg-color: #fff !default;
-$fg-color: #000 !default;
-$alt-bg-color: #fff !default;
+$bg-color: #fafafa !default;
+$fg-color: #212121 !default;
+$alt-bg-color: #e0e0e0 !default;
 $alt-fg-color: #000 !default;
-$darker-alt-bg-color: #000 !default;
+$darker-alt-bg-color: #ccc !default;
 $link-color: #1565c0 !default;
 
 // Dark colors

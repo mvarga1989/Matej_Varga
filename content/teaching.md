@@ -2,12 +2,14 @@
 title = "Teaching"
 +++
 
+I have been teaching since 2012 at the University of Zagreb and ETH Zurich, including 10 semesters of field courses. Since December 2025 I have been a visiting assistant professor at University North. Online courses for professionals are available at the [Geospatial Engineering Academy](https://gea.scanbim.ch).
+
 ## Lectures, exercises, seminars
 
 | Course name                                           | Total semesters | Responsibilities                                 |
 |------------------------------------------------------|-----------------|---------------------------------------------------|
-| Engineering Geodesy                                  | 4               | E, S, C                                           |
-| Geospatial Reference Systems and Geometrical Geodesy | 11              | L, E, S                                           |
+| Engineering Geodesy                                  | 5               | E, S, C                                           |
+| Geospatial Reference Systems and Geometrical Geodesy | 12              | L, E, S                                           |
 | Physical Geodesy                                     | 8               | L, E                                              |
 | Geophysical Geodesy                                  | 6               | S                                                 |
 | Geomagnetism                                         | 6               | E, S, C                                           |
