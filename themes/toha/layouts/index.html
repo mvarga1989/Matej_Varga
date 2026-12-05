@@ -1,0 +1,14 @@
+{{- $layout := .Site.Params.home.layout | default "portfolio" -}}
+{{- if eq $layout "portfolio" -}}
+  {{- if .Site.Params.features.portfolio.modern.enable -}}
+    {{- partial "portfolio/modern/home.html" . -}}
+  {{- else -}}
+    {{- partial "portfolio/home.html" . -}}
+  {{- end -}}
+{{- else if eq $layout "docs" -}}
+  {{- partial "docs/page.html" . -}}
+{{- else if eq $layout "blog" -}}
+  {{- partial "blog/home.html" . -}}
+{{- else -}}
+  {{- errorf "Unknown params.home.layout %q; expected portfolio, docs or blog" $layout -}}
+{{- end -}}

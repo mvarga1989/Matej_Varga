@@ -1,0 +1,17 @@
+section:
+  name: Ausserhalb der Arbeit
+  id: personal
+  template: sections/accomplishments.html
+  enable: true
+  weight: 13
+  showOnNavbar: false
+
+accomplishments:
+- name: Fussballschiedsrichter
+  timeline: "2006 – 2018"
+  organization:
+    name: Kroatischer Fussballverband
+  courseOverview: Bis zur zweiten kroatischen Liga; Entscheidungen unter Druck, Konfliktlösung und Vorbereitung mit Videoanalyse.
+- name: Laufen, Fussball und Gitarre
+  organization:
+    name: Hobbys

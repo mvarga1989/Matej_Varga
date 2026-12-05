@@ -1,0 +1,23 @@
+section:
+  name: Sprachen
+  id: languages
+  template: sections/accomplishments.html
+  enable: true
+  weight: 9
+  showOnNavbar: false
+
+accomplishments:
+- name: Englisch
+  organization:
+    name: C1
+  courseOverview: Verhandlungssicher; Lehre, Berichte und Projektarbeit auf Englisch.
+- name: Deutsch
+  organization:
+    name: B2
+  courseOverview: Kundenkommunikation auf Deutsch. Mündliche telc-B2-Prüfung bestanden, Zertifikat ausstehend; C1 in Arbeit.
+- name: Kroatisch
+  organization:
+    name: Muttersprache
+- name: Französisch
+  organization:
+    name: A1

@@ -1,0 +1,22 @@
+section:
+  name: Peer Review & Editorial Work
+  id: service
+  template: sections/accomplishments.html
+  enable: true
+  weight: 10
+  showOnNavbar: false
+
+accomplishments:
+- name: Editorial board member
+  organization:
+    name: Journal of Geodetic Science
+    url: "https://www.degruyter.com/journal/key/jogs/html"
+- name: Reviewer for 10 international journals
+  organization:
+    name: Peer review
+  courseOverview: "Journal of Geodesy, Geophysical Journal International, Survey Review, International Journal of Digital Earth, International Journal of Image and Data Fusion, International Journal of Remote Sensing, Journal of Surveying Engineering, Remote Sensing Letters, Transactions in GIS and Geofizika."
+- name: Editor-in-Chief, Ekscentar
+  timeline: "2009 – 2011"
+  organization:
+    name: Faculty of Geodesy, University of Zagreb
+  courseOverview: Student professional magazine; content planning, editing, deadlines and preparation of articles for publication.

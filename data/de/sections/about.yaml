@@ -1,0 +1,56 @@
+section:
+  name: Über mich
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+  template: sections/about.html
+
+designation: Geodät, Data Scientist und Business Developer (MSc, PhD)
+
+summary: 'Ich bin Geodät und Geomatikingenieur mit Wohnsitz in Zürich. In meiner Arbeit verbinde ich Ingenieurvermessung und Geodäsie mit Data Science und Analytics sowie mit Business Development. GNSS-, Punktwolken- und Monitoringdaten werte ich mit Python, SQL und Machine Learning aus, und Kundinnen und Kunden gewinne und betreue ich selbst, vom ersten Kontakt bis zum Vertrag. Als Gründer von AEC&I und Zajedno.CH habe ich ein Netzwerk von rund 800 Fachleuten aufgebaut, darunter Gründerinnen, Gründer und Führungskräfte.
+
+
+ Von 2021 bis Januar 2026 war ich wissenschaftlicher Oberassistent und Dozent an der [ETH Zürich](https://igp.ethz.ch/). Dort leitete ich Beratungsprojekte für das [CERN](https://home.cern/) und [swisstopo](https://www.swisstopo.admin.ch/de) sowie ein Mobile-Mapping-Projekt für die Stadt Zürich. Davor arbeitete ich an der Geodätischen Fakultät der Universität Zagreb (2012–2021). Seit Dezember 2025 bin ich Gastdozent (Visiting Assistant Professor) an der University North.'
+
+socialLinks:
+- name: E-Mail
+  icon: "fas fa-envelope"
+  url: "mvarga1989@gmail.com"
+- name: LinkedIn
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/vargamatej/"
+- name: Google Scholar
+  icon: "fas fa-graduation-cap"
+  url: "https://scholar.google.com/citations?user=2W9hgJ8AAAAJ"
+- name: ORCID
+  icon: "fab fa-orcid"
+  url: "https://orcid.org/0000-0002-3453-169X"
+- name: ResearchGate
+  icon: "fab fa-researchgate"
+  url: "https://www.researchgate.net/profile/Matej-Varga"
+- name: Github
+  icon: "fab fa-github"
+  url: "https://github.com/mvarga1989"
+
+highlights:
+- value: "13"
+  label: h-Index
+  sub: 650 Zitierungen
+  href: "#publications"
+- value: "17"
+  label: Begutachtete Fachartikel
+  sub: Publikationen
+  href: "#publications"
+- value: "19"
+  label: Betreute BSc- und MSc-Arbeiten
+  sub: ETH Zürich & Univ. Zagreb
+  href: "/de/supervision/"
+- value: "800"
+  label: Fachleute in meinem Netzwerk
+  sub: AEC&I und Zajedno.CH
+  href: "#projects"
+
+resourceLinks:
+- title: "vCard herunterladen"
+  url: "files/Matej_Varga.vcf"

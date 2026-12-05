@@ -1,0 +1,31 @@
+section:
+  name: Ausrüstung und Lizenzen
+  id: equipment
+  template: sections/accomplishments.html
+  enable: true
+  weight: 8
+  showOnNavbar: false
+
+accomplishments:
+- name: Tachymeter und Laserscanner
+  organization:
+    name: Leica Geosystems
+    url: "https://leica-geosystems.com/"
+  courseOverview: Leica Totalstationen und terrestrische Laserscanner, Feldsoftware Leica Captivate, Punktwolkenverarbeitung in Leica Cyclone.
+- name: Reality capture
+  organization:
+    name: Laserscanning, SLAM, Drohne, 360°-Kamera
+  courseOverview: Terrestrisches und SLAM-Laserscanning, Drohnenphotogrammetrie und 360°-Aufnahmen für Bestandesdokumentation, Inspektionen und Scan-to-BIM.
+- name: Auswertesoftware
+  organization:
+    name: Punktwolken, CAD, GNSS
+  courseOverview: Leica Cyclone, CloudCompare, Open3D, Agisoft Metashape, Civil 3D, AutoCAD, RTKLIB und Trimble Business Center.
+- name: Drohnenausweis, Kategorie A2
+  organization:
+    name: BAZL / EASA
+    url: "https://www.bazl.admin.ch/bazl/de/home/drohnen.html"
+  courseOverview: EASA-Fernpilotenzeugnis der offenen Kategorie A2 für Flüge in der Nähe von Personen.
+- name: Bevollmächtigter Vermessungsingenieur
+  timeline: "2016 – 2020"
+  organization:
+    name: Kroatische Kammer der bevollmächtigten Vermessungsingenieure

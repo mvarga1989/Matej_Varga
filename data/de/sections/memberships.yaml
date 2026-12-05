@@ -1,0 +1,23 @@
+section:
+  name: Mitgliedschaften
+  id: memberships
+  template: sections/accomplishments.html
+  enable: true
+  weight: 11
+  showOnNavbar: false
+
+accomplishments:
+- name: Bauen digital Schweiz / buildingSMART Switzerland
+  timeline: "seit 2025"
+  organization:
+    name: Mitglied
+    url: "https://bauen-digital.ch/"
+- name: ETH Alumni
+  timeline: "seit 2024"
+  organization:
+    name: Mitglied
+    url: "https://www.ethz-alumni.ch/"
+- name: Kroatische Geodätische Gesellschaft und Kroatische Kartografische Gesellschaft
+  timeline: "2012 – 2020"
+  organization:
+    name: Mitglied

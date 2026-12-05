@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /search/
+Disallow: /de/search/
+
+Sitemap: {{ "sitemap.xml" | absURL }}

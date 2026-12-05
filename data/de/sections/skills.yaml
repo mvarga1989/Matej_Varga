@@ -1,0 +1,27 @@
+section:
+  name: Kompetenzen
+  id: skills
+  enable: true
+  weight: 2
+  showOnNavbar: true
+  filter: false
+
+skills:
+- name: GNSS und Navigation
+  summary: "Hochpräzise GNSS-Auswertung, permanente Netze, Positionierung und Navigation mit Smartphones (PPP, RTK, Factor-Graph-Optimierung)."
+- name: Ingenieurvermessung
+  summary: "Tachymetrie, Nivellement und GNSS; Absteckung, Kontroll- und Bestandesaufnahmen; Schweizer Bezugssysteme LV95, LN02, LHN95."
+- name: 3D-Laserscanning und Scan-to-BIM
+  summary: "Terrestrisches und SLAM-Laserscanning, Drohnenphotogrammetrie, Punktwolkenverarbeitung sowie BIM- und CAD-Modellierung."
+- name: Data Science und Analytics
+  summary: "Python (NumPy, Pandas), SQL, R und Matlab; Machine Learning (TensorFlow, PyTorch) für Smartphone-Navigation und Punktwolken; statistische Auswertung von GNSS- und Monitoringdaten; C++ und Fortran, mehr als 40 000 Zeilen Forschungscode."
+- name: Business Development
+  summary: "Akquisition von B2B-Kunden vom ersten Kontakt bis zum Vertrag: Besuche, Offerten, Preisgestaltung und Verhandlungen; Marketing über Website und LinkedIn; Beobachtung der Markttrends in der Schweizer Bau- und Immobilienbranche."
+- name: Business Networking
+  summary: "Gründer von AEC&I (20 Anlässe, 200 Mitglieder) und Zajedno.CH (30 Anlässe, mehr als 500 Teilnehmende); Reichweite von rund 800 Fachleuten, darunter Gründerinnen, Gründer und Führungskräfte; Partner und Sponsoren für Anlässe."
+- name: Projekt- und Kundenmanagement
+  summary: "Beratungsmandate für das CERN, swisstopo und die Stadt Zürich; Offerten, Budgets und Kundenkommunikation auf Deutsch und Englisch."
+- name: Geodätische Bezugssysteme
+  summary: "Lage- und Höhenbezugssysteme, Transformationen und geodätische Netze, von Landessystemen bis zum FCC des CERN."
+- name: Schwerefeld- und Geoidmodellierung
+  summary: "Regionale Geoid- und Schwerefeldmodelle für Europa, die Alpen, Kroatien, Colorado und das Mittelmeer."

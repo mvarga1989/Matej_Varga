@@ -1,0 +1,27 @@
+section:
+  name: Skills
+  id: skills
+  enable: true
+  weight: 2
+  showOnNavbar: true
+  filter: false
+
+skills:
+- name: GNSS & Navigation
+  summary: "High-precision GNSS processing, permanent networks, smartphone positioning and navigation (PPP, RTK, factor graph optimization)."
+- name: Engineering Surveying
+  summary: "Total station, levelling and GNSS surveys; setting out, control and as-built measurements; Swiss systems LV95, LN02, LHN95."
+- name: 3D Laser Scanning & Scan-to-BIM
+  summary: "Terrestrial and SLAM laser scanning, drone photogrammetry, point cloud processing and BIM/CAD modelling."
+- name: Data Science & Analytics
+  summary: "Python (NumPy, Pandas), SQL, R and Matlab; machine learning (TensorFlow, PyTorch) for smartphone navigation and point clouds; statistical analysis of GNSS and monitoring data; C++ and Fortran, more than 40,000 lines of research code."
+- name: Business Development
+  summary: "Acquisition of B2B clients from the first contact to the contract: visits, offers, pricing and negotiations; marketing through the web and LinkedIn; following market trends in the Swiss AEC sector."
+- name: Business Networking
+  summary: "Founder of AEC&I (20 events, 200 members) and Zajedno.CH (30 events, more than 500 participants); a combined reach of about 800 professionals, including founders and executives; partners and sponsors for events."
+- name: Project & Client Management
+  summary: "Consultancy mandates for CERN, swisstopo and the City of Zurich; offers, budgets and client communication in German and English."
+- name: Geodetic Reference Systems
+  summary: "Coordinate and height reference systems, transformations and geodetic networks, from national systems to CERN's FCC."
+- name: Gravity Field & Geoid Modelling
+  summary: "Regional geoid and gravity field models for Europe, the Alps, Croatia, Colorado and the Mediterranean Sea."

@@ -1,0 +1,237 @@
+section:
+  name: Publications
+  id: publications
+  enable: true
+  weight: 6
+  showOnNavbar: true
+
+buttons:
+- name: All
+  filter: "all"
+- name: "GNSS"
+  filter: "gnss"
+- name: "Gravity field & geoid"
+  filter: "gravity"
+- name: "Point clouds & monitoring"
+  filter: "pointclouds"
+- name: "Reference systems"
+  filter: "referencesystems"
+
+publications:
+- title: "Cross-modal feature fusion for robust point cloud registration with ambiguous geometry"
+  publishedIn:
+    name: "ISPRS Journal of Photogrammetry and Remote Sensing"
+    date: "2025"
+  authors:
+  - name: "Wang, Z."
+  - name: "Huang, S."
+  - name: "Butt, J. A."
+  - name: "Cai, Y."
+  - name: "Varga, M."
+  - name: "Wieser, A."
+  paper:
+    url: "https://doi.org/10.48550/arXiv.2505.13088"
+  categories: ["pointclouds"]
+  tags: []
+
+- title: "Raw GNSS data collected using smartphones and low-cost receiver under optimal and sub-optimal conditions"
+  publishedIn:
+    name: "Data in Brief"
+    date: "2024"
+  authors:
+  - name: "Tomaštík, J."
+  - name: "Varga, M."
+  - name: "Everett, T."
+  paper:
+    doi: "10.1016/j.dib.2024.110148"
+  categories: ["gnss"]
+  tags: []
+
+- title: "Seismic Disturbances and Geodetic Effects: Unraveling the Impact of the Mw 6.2 Petrinja Earthquake on the Croatian Positioning System CROPOS"
+  publishedIn:
+    name: "Geosciences 14(1), 6"
+    date: "2023"
+  authors:
+  - name: "Bjelotomić Oršulić, O."
+  - name: "Varga, M."
+  - name: "Yalvac, S."
+  paper:
+    doi: "10.3390/geosciences14010006"
+  categories: ["gnss"]
+  tags: []
+
+- title: "Assessing the alignment between geometry and colors in TLS colored point clouds"
+  publishedIn:
+    name: "ISPRS Annals X-1/W1-2023"
+    date: "2023"
+  authors:
+  - name: "Wang, Z."
+  - name: "Varga, M."
+  - name: "Medić, T."
+  - name: "Wieser, A."
+  paper:
+    doi: "10.5194/isprs-annals-X-1-W1-2023-597-2023"
+  categories: ["pointclouds"]
+  tags: []
+
+- title: "MIMO-SAR Interferometric Measurements for Wind Turbine Tower Deformation Monitoring"
+  publishedIn:
+    name: "Energies 16(3), 1518"
+    date: "2023"
+  authors:
+  - name: "Baumann-Ouyang, A."
+  - name: "Butt, J. A."
+  - name: "Varga, M."
+  - name: "Wieser, A."
+  paper:
+    doi: "10.3390/en16031518"
+  categories: ["pointclouds"]
+  tags: []
+
+- title: "Colorado geoid computation experiment: overview and summary"
+  publishedIn:
+    name: "Journal of Geodesy"
+    date: "2021"
+  authors:
+  - name: "Wang, Y. M."
+  - name: "Sánchez, L."
+  - name: "..."
+  - name: "Varga, M."
+  - name: "..."
+  paper:
+    doi: "10.1007/s00190-021-01567-9"
+  categories: ["gravity"]
+  tags: []
+
+- title: "Contribution of GRAV-D airborne gravity to improvement of regional gravimetric geoid modelling in Colorado, USA"
+  publishedIn:
+    name: "Journal of Geodesy"
+    date: "2021"
+  authors:
+  - name: "Varga, M."
+  - name: "Pitoňák, M."
+  - name: "Novák, P."
+  - name: "Bašić, T."
+  paper:
+    doi: "10.1007/s00190-021-01494-9"
+  categories: ["gravity"]
+  tags: []
+
+- title: "The first pan-Alpine surface-gravity database, a modern compilation that crosses frontiers"
+  publishedIn:
+    name: "Earth System Science Data 13(5)"
+    date: "2021"
+  authors:
+  - name: "Zahorec, P."
+  - name: "Papčo, J."
+  - name: "..."
+  - name: "Varga, M."
+  paper:
+    doi: "10.5194/essd-13-2165-2021"
+  categories: ["gravity"]
+  tags: []
+
+- title: "Coseismic Ground Displacement after the Mw6.2 Earthquake in NW Croatia Determined from Sentinel-1 and GNSS CORS Data"
+  publishedIn:
+    name: "Geosciences 11(4), 170"
+    date: "2021"
+  authors:
+  - name: "Bjelotomić Oršulić, O."
+  - name: "Markovinović, D."
+  - name: "Varga, M."
+  - name: "Bašić, T."
+  paper:
+    doi: "10.3390/geosciences11040170"
+  categories: ["gnss"]
+  tags: []
+
+- title: "Gravity anomaly models with geophysical interpretation of the Republic of Croatia, including Adriatic and Dinarides regions"
+  publishedIn:
+    name: "Geophysical Journal International 226(3)"
+    date: "2021"
+  authors:
+  - name: "Varga, M."
+  - name: "Stipčević, J."
+  paper:
+    doi: "10.1093/gji/ggab180"
+  categories: ["gravity"]
+  tags: []
+
+- title: "Practical applicability of processing static, short-observation-time raw GNSS measurements provided by a smartphone under tree vegetation"
+  publishedIn:
+    name: "Measurement 178, 109397"
+    date: "2021"
+  authors:
+  - name: "Tomaštík, J."
+  - name: "Varga, M."
+  paper:
+    doi: "10.1016/j.measurement.2021.109397"
+  categories: ["gnss"]
+  tags: []
+
+- title: "LTide: Matlab/Octave software tool for temporal and spatial analysis of tidal gravity acceleration effects according to Longman formulas"
+  publishedIn:
+    name: "Earth Science Informatics 12"
+    date: "2019"
+  authors:
+  - name: "Bjelotomić Oršulić, O."
+  - name: "Varga, M."
+  - name: "Markovinović, D."
+  - name: "Bašić, T."
+  paper:
+    doi: "10.1007/s12145-019-00379-y"
+  categories: ["gravity"]
+  tags: []
+
+- title: "The impact of terrestrial gravity data density on geoid accuracy: case study Bilogora in Croatia"
+  publishedIn:
+    name: "Survey Review"
+    date: "2019"
+  authors:
+  - name: "Bjelotomić Oršulić, O."
+  - name: "Markovinović, D."
+  - name: "Varga, M."
+  - name: "Bašić, T."
+  paper:
+    url: "https://www.tandfonline.com/doi/full/10.1080/00396265.2018.1562747"
+  categories: ["gravity"]
+  tags: []
+
+- title: "Accuracy validation and comparison of global digital elevation models over Croatia"
+  publishedIn:
+    name: "International Journal of Remote Sensing 36(1)"
+    date: "2015"
+  authors:
+  - name: "Varga, M."
+  - name: "Bašić, T."
+  paper:
+    doi: "10.1080/01431161.2014.994720"
+  categories: ["referencesystems"]
+  tags: []
+
+- title: "Empirical Comparison of the Geodetic Coordinate Transformation Models: a Case Study of Croatia"
+  publishedIn:
+    name: "Survey Review 48"
+    date: "2015"
+  authors:
+  - name: "Varga, M."
+  - name: "Grgić, M."
+  - name: "Bašić, T."
+  paper:
+    doi: "10.1080/00396265.2015.1104092"
+  categories: ["referencesystems"]
+  tags: []
+
+- title: "Empirical Research of Interpolation Methods in Distortion Modeling for the Coordinate Transformation between Local and Global Geodetic Datums"
+  publishedIn:
+    name: "Journal of Surveying Engineering 142(2)"
+    date: "2015"
+  authors:
+  - name: "Grgić, M."
+  - name: "Varga, M."
+  - name: "Bašić, T."
+  paper:
+    doi: "10.1061/(asce)su.1943-5428.0000154"
+  categories: ["referencesystems"]
+  tags: []
+

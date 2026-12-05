@@ -1,0 +1,22 @@
+section:
+  name: Gutachter- und Redaktionstätigkeit
+  id: service
+  template: sections/accomplishments.html
+  enable: true
+  weight: 10
+  showOnNavbar: false
+
+accomplishments:
+- name: Mitglied des Editorial Board
+  organization:
+    name: Journal of Geodetic Science
+    url: "https://www.degruyter.com/journal/key/jogs/html"
+- name: Gutachter für 10 internationale Fachzeitschriften
+  organization:
+    name: Peer Review
+  courseOverview: "Journal of Geodesy, Geophysical Journal International, Survey Review, International Journal of Digital Earth, International Journal of Image and Data Fusion, International Journal of Remote Sensing, Journal of Surveying Engineering, Remote Sensing Letters, Transactions in GIS und Geofizika."
+- name: Chefredaktor, Ekscentar
+  timeline: "2009 – 2011"
+  organization:
+    name: Geodätische Fakultät, Universität Zagreb
+  courseOverview: Studentische Fachzeitschrift; Themenplanung, Lektorat, Termine und Aufbereitung der Artikel für die Publikation.

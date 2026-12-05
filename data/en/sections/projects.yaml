@@ -1,0 +1,102 @@
+section:
+  name: Projects
+  id: projects
+  enable: true
+  weight: 5
+  showOnNavbar: true
+
+buttons:
+- name: All
+  filter: "all"
+- name: Professional & Consultancy
+  filter: "consultancy"
+- name: Research
+  filter: "research"
+- name: Community
+  filter: "community"
+
+projects:
+- name: 3D model gallery (examples)
+  role: Interactive 3D models
+  timeline: "2024 – present"
+  url: "/scanbim/#3d-models"
+  target: self
+  image: images/projects/scanbim_3dmodels.jpg
+  summary: Interactive 3D models from laser scanning and drone photogrammetry, viewable in the browser.
+  tags: ["consultancy"]
+- name: BIM model viewer (examples)
+  role: Interactive BIM models
+  timeline: "2024 – present"
+  url: "/scanbim/#bim-models"
+  target: self
+  image: images/projects/scanbim_bimmodels.jpg
+  summary: Scan-to-BIM sample models of buildings, houses and a school, viewable in the browser.
+  tags: ["consultancy"]
+- name: Geodetic infrastructure for CERN's Future Circular Collider
+  role: Principal consultant
+  timeline: "2020 – 2026"
+  url: "https://fcc.web.cern.ch/"
+  summary: Coordinate reference systems, surface reference network, position transfer into the tunnel, interface to civil engineering monitoring and calibration of geodetic equipment. All five concepts were applied by CERN in practice.
+  tags: ["consultancy"]
+- name: Surface kinematics in the FCC area
+  role: Principal consultant
+  timeline: "2024 – 2026"
+  summary: Assessment of ground motion from legacy data and high-precision multi-campaign GNSS processing.
+  tags: ["consultancy"]
+- name: Swiss national geomagnetic network
+  role: Project lead and principal consultant
+  timeline: "2022 – 2023"
+  summary: Concept and specification of the national geomagnetic network for swisstopo (report CH-GEOMAG-1).
+  tags: ["consultancy"]
+- name: Mobile mapping with e-scooter and iPhone
+  role: Initiator and project lead
+  timeline: "2024 – 2025"
+  summary: Low-cost mobile mapping system for the City of Zurich, designed, built and evaluated in the street.
+  tags: ["consultancy","research"]
+- name: GNSS smartphone navigation in urban environments
+  role: Project lead
+  timeline: "2024"
+  summary: Machine learning and factor graph optimization for robust positioning when signals are blocked or reflected.
+  tags: ["research"]
+- name: Construction site tracking with digital twins
+  role: Idea and project lead
+  timeline: "2025 – 2026"
+  summary: Virtual walkthrough with AI-segmented changes for ETH Future of Construction.
+  tags: ["research"]
+- name: Lausanne Cathedral and Kreuzkirche 3D models
+  role: Project lead
+  timeline: "2024"
+  summary: Laser scanning and detailed 3D models for cultural heritage documentation, including an extended reality application.
+  tags: ["research"]
+- name: CroCoord v1.0
+  role: Requirements and development follow-up
+  timeline: "2020"
+  summary: Android app for near real-time 3D PPP multi-GNSS positioning with smartphones.
+  tags: ["research"]
+- name: Geoid models for the Alps, the Mediterranean and Colorado
+  role: Researcher
+  timeline: "2015 – 2025"
+  summary: European Alps Geoid, Geomed-2 and the 1-cm geoid Colorado experiment.
+  tags: ["research"]
+- name: CROPOS after the Petrinja earthquake
+  role: Researcher
+  timeline: "2021 – 2023"
+  summary: Coseismic displacement from Sentinel-1 and GNSS, and the resilience of the Croatian positioning service.
+  tags: ["research"]
+- name: AEC&I Business Community
+  role: Founder
+  timeline: "2025 – present"
+  url: "https://aeci.ch"
+  summary: Networking events for founders and professionals from architecture, engineering, construction and investment in Switzerland; 20 events, 200 community members, partners and sponsors.
+  tags: ["community"]
+- name: Zajedno.CH
+  role: Founder
+  timeline: "2024 – present"
+  summary: Business community for professionals in Switzerland with Western Balkan origins; 30 events, more than 500 participants.
+  tags: ["community"]
+- name: Geospatial Engineering Academy
+  role: Founder
+  timeline: "2025 – present"
+  url: "https://gea.scanbim.ch"
+  summary: Online learning for geomatics and surveying professionals.
+  tags: ["community"]

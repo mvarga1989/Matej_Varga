@@ -1,6 +1,14 @@
-+++
-title = "Teaching"
-+++
+---
+translationKey: teaching
+title: "Teaching"
+description: "University teaching since 2012 at ETH Zurich, University of Zagreb and University North, plus online geomatics courses at Geospatial Engineering Academy."
+date: 2026-12-04
+hero: /images/site/background.jpg
+menu:
+  sidebar:
+    name: Teaching
+    identifier: teaching
+---
 
 I have been teaching since 2012 at the University of Zagreb and ETH Zurich, including 10 semesters of field courses. Since December 2025 I have been a visiting assistant professor at University North. Online courses for professionals are available at the [Geospatial Engineering Academy](https://gea.scanbim.ch).
 
@@ -19,4 +27,4 @@ I have been teaching since 2012 at the University of Zagreb and ETH Zurich, incl
 | Analysis and Processing of Geodetic Measurements     | 2               | E                                                 |
 | Industrial Metrology and Machine Vision              | 1               | S                                                 |
 | Special algorithms for processing geodetic measurements | 1             | E                                                 |
-| :warning: L: lectures, E: exercises, S: seminar, C: field campaigns           |                 |  |
+| L: lectures, E: exercises, S: seminar, C: field campaigns           |                 |  |

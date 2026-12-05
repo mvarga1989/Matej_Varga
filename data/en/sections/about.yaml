@@ -1,0 +1,56 @@
+section:
+  name: About
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+  template: sections/about.html
+
+designation: Geodesist, Data Scientist & Business Developer (MSc, PhD)
+
+summary: 'I am a geodesist and geomatics engineer based in Zurich, and my work brings together three fields: engineering surveying and geodesy, data science and analytics, and business development. I analyse GNSS, point cloud and monitoring data with Python, SQL and machine learning, and I win and look after clients myself, from the first contact to the contract. As founder of AEC&I and Zajedno.CH I have built a network of about 800 professionals, including founders and executives.
+
+
+ From 2021 to January 2026 I was a senior scientific assistant and lecturer at [ETH Zurich](https://igp.ethz.ch/), where I led consultancy projects for [CERN](https://home.cern/) and [swisstopo](https://www.swisstopo.admin.ch/en) and a mobile mapping project for the City of Zurich. Before that I worked at the Faculty of Geodesy, University of Zagreb (2012–2021). Since December 2025 I have been a visiting assistant professor at University North.'
+
+socialLinks:
+- name: Email
+  icon: "fas fa-envelope"
+  url: "mvarga1989@gmail.com"
+- name: LinkedIn
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/vargamatej/"
+- name: Google Scholar
+  icon: "fas fa-graduation-cap"
+  url: "https://scholar.google.com/citations?user=2W9hgJ8AAAAJ"
+- name: ORCID
+  icon: "fab fa-orcid"
+  url: "https://orcid.org/0000-0002-3453-169X"
+- name: ResearchGate
+  icon: "fab fa-researchgate"
+  url: "https://www.researchgate.net/profile/Matej-Varga"
+- name: Github
+  icon: "fab fa-github"
+  url: "https://github.com/mvarga1989"
+
+highlights:
+- value: "13"
+  label: h-index
+  sub: 650 citations
+  href: "#publications"
+- value: "17"
+  label: Peer-reviewed journal articles
+  sub: Publications
+  href: "#publications"
+- value: "19"
+  label: Supervised BSc & MSc theses
+  sub: ETH Zurich & Univ. of Zagreb
+  href: "/supervision/"
+- value: "800"
+  label: Professionals in my network
+  sub: AEC&I and Zajedno.CH
+  href: "#projects"
+
+resourceLinks:
+- title: "Download vCard"
+  url: "files/Matej_Varga.vcf"

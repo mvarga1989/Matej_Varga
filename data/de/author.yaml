@@ -1,0 +1,15 @@
+name: "Matej Varga"
+nickname: "Matej"
+greeting: "Grüezi, ich bin"
+image: "images/author/matej.png"
+contactInfo:
+  email: "mvarga1989@gmail.com"
+  linkedin: vargamatej
+  github: mvarga1989
+  researchgate: Matej-Varga
+summary:
+  - Ich bin Geodät und Geomatikingenieur
+  - Ich mache aus Sensordaten Erkenntnisse, mit Python, SQL und Machine Learning
+  - Ich gewinne Kunden und entwickle neues Geschäft
+  - Ich vernetze rund 800 Fachleute in der Schweiz
+  - Ich arbeite mit GNSS, Laserscanning und 3D-Modellen

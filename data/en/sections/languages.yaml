@@ -1,0 +1,23 @@
+section:
+  name: Languages
+  id: languages
+  template: sections/accomplishments.html
+  enable: true
+  weight: 9
+  showOnNavbar: false
+
+accomplishments:
+- name: English
+  organization:
+    name: C1
+  courseOverview: Professional working proficiency; teaching, reports and project work in English.
+- name: German
+  organization:
+    name: B2
+  courseOverview: Client communication in German. telc B2 oral exam passed, certificate pending; working toward C1.
+- name: Croatian
+  organization:
+    name: Native
+- name: French
+  organization:
+    name: A1

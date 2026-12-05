@@ -1,0 +1,31 @@
+section:
+  name: Equipment & Licences
+  id: equipment
+  template: sections/accomplishments.html
+  enable: true
+  weight: 8
+  showOnNavbar: false
+
+accomplishments:
+- name: Total stations and laser scanners
+  organization:
+    name: Leica Geosystems
+    url: "https://leica-geosystems.com/"
+  courseOverview: Leica total stations and terrestrial laser scanners, field software Leica Captivate, point cloud processing in Leica Cyclone.
+- name: Reality capture
+  organization:
+    name: Laser scanning, SLAM, drone, 360° camera
+  courseOverview: Terrestrial and SLAM laser scanning, drone photogrammetry and 360° imagery for as-built documentation, inspections and Scan-to-BIM.
+- name: Processing software
+  organization:
+    name: Point clouds, CAD, GNSS
+  courseOverview: Leica Cyclone, CloudCompare, Open3D, Agisoft Metashape, Civil 3D, AutoCAD, RTKLIB and Trimble Business Center.
+- name: Drone licence, Category A2
+  organization:
+    name: FOCA / EASA
+    url: "https://www.bazl.admin.ch/bazl/en/home/drones.html"
+  courseOverview: EASA open category A2 certificate of competency for drone operations close to people.
+- name: Chartered Geodetic Engineer
+  timeline: "2016 – 2020"
+  organization:
+    name: Croatian Chamber of Chartered Geodetic Engineers

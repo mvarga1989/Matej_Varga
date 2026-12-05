@@ -1,0 +1,96 @@
+{{- $page := .page -}}
+{{- $siteData := hugo.Data.site | default dict -}}
+{{- with (index hugo.Data $page.Language.Lang).site }}{{ $siteData = . }}{{ end -}}
+{{- $description := $page.Description | default "" -}}
+{{- if not $description -}}
+  {{- if $page.IsHome -}}
+    {{- $description = $siteData.description | default (partial "helpers/get-description.html" $page) -}}
+  {{- else -}}
+    {{- $description = partial "helpers/get-description.html" $page -}}
+  {{- end -}}
+{{- end -}}
+{{- $pageTitle := $page.Site.Title -}}
+{{- if $page.IsHome -}}
+  {{- if eq $page.Language.Lang "de" -}}
+    {{- $pageTitle = printf "%s – Geodät, Data Scientist & Business Developer (Zürich)" $page.Site.Title -}}
+  {{- else -}}
+    {{- $pageTitle = printf "%s – Geodesist, Data Scientist & Business Developer (Zurich)" $page.Site.Title -}}
+  {{- end -}}
+{{- else if $page.Title -}}
+  {{- $pageTitle = printf "%s | %s" $page.Title $page.Site.Title -}}
+{{- end -}}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ $description }}">
+  <title>{{ $pageTitle }}</title>
+  {{- with $page.Params.relcanonical -}}
+  <link rel="canonical" href="{{ . | relLangURL }}">
+  {{- else -}}
+  <link rel="canonical" href="{{ $page.Permalink }}">
+  {{- end -}}
+  {{- if $page.IsTranslated -}}
+    <link rel="alternate" hreflang="{{ $page.Language.Lang }}" href="{{ $page.Permalink }}">
+    {{- range $page.Translations -}}
+    <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+    {{- end -}}
+    {{- if eq $page.Language.Lang "en" -}}
+    <link rel="alternate" hreflang="x-default" href="{{ $page.Permalink }}">
+    {{- else -}}
+      {{- range $page.Translations -}}
+        {{- if eq .Language.Lang "en" -}}
+    <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{ partial "misc/favicon.html" $page }}
+  {{ partial "opengraph.html" $page }}
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ $pageTitle }}">
+  <meta name="twitter:description" content="{{ $description }}">
+  {{- $twImage := "" -}}
+  {{- with $page.Params.images -}}
+    {{- $twImage = index . 0 -}}
+  {{- else -}}
+    {{- $twImage = $siteData.openGraph.image | default (index hugo.Data $page.Language.Lang).author.image -}}
+  {{- end -}}
+  {{- with $twImage -}}
+  <meta name="twitter:image" content="{{ partial "helpers/get-image-url.html" (dict "context" $page "path" .) }}">
+  {{- end -}}
+  {{ partial "robots.html" $page }}
+  {{ partial "structured-data.html" $page }}
+  {{ partial "analytics.html" $page }}
+  {{ with $page.OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ $page.Site.Title }}">{{ end }}
+  {{ with resources.Get "scripts/modern/theme-init.js" }}<script>{{ .Content | safeJS }}</script>{{ end }}
+  {{ with (templates.Defer (dict "key" "toha-modern-css")) }}{{ partial "modern/styles.html" . }}{{ end }}
+  {{- with resources.Get "styles/modern/portfolio.css" -}}
+    {{- $pfCSS := . | minify | fingerprint -}}
+    <link rel="stylesheet" href="{{ $pfCSS.RelPermalink }}" integrity="{{ $pfCSS.Data.Integrity }}" crossorigin="anonymous">
+  {{- end -}}
+  {{- $entry := "scripts/modern/portfolio-application.js" -}}
+  {{- if $page.Site.Params.features.portfolio.modern.search.enable -}}
+    {{- $entry = "scripts/modern/portfolio-application-search.js" -}}
+  {{- end -}}
+  {{- with resources.Get $entry -}}
+    {{- $pfJS := . | js.Build (dict "targetPath" "portfolio-modern.js" "minify" (not hugo.IsDevelopment)) | fingerprint -}}
+    <script src="{{ $pfJS.RelPermalink }}" integrity="{{ $pfJS.Data.Integrity }}" defer crossorigin="anonymous"></script>
+  {{- end -}}
+  <style>
+    .portfolio-modern .subpage-hero .hero-inner {
+      padding-block: clamp(2.25rem, 5vw, 3.5rem);
+      text-align: left;
+      align-items: flex-start;
+    }
+    .portfolio-modern .subpage-hero .hero-summary {
+      max-width: 48rem;
+      margin-inline: 0;
+    }
+    .portfolio-modern .subpage-article {
+      max-width: 56rem;
+    }
+    .portfolio-modern .subpage-article h2 {
+      scroll-margin-top: calc(var(--header-height) + var(--topic-nav-height) + 1.5rem);
+    }
+  </style>
+</head>

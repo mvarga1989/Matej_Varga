@@ -1,0 +1,17 @@
+section:
+  name: Beyond Work
+  id: personal
+  template: sections/accomplishments.html
+  enable: true
+  weight: 13
+  showOnNavbar: false
+
+accomplishments:
+- name: Football referee
+  timeline: "2006 – 2018"
+  organization:
+    name: Croatian Football Federation
+  courseOverview: Refereed up to the 2nd Croatian national league; decisions under pressure, conflict resolution and preparation with video analysis.
+- name: Running, football and guitar
+  organization:
+    name: Hobbies

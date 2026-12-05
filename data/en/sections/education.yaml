@@ -1,0 +1,33 @@
+section:
+  name: Education
+  id: education
+  template: sections/education.html
+  enable: true
+  weight: 4
+  showOnNavbar: true
+
+degrees:
+- name: PhD in Geodesy
+  icon: fa-microscope
+  timeframe: 2012–2018
+  institution:
+    name: University of Zagreb, Faculty of Geodesy
+    url: "https://www.geof.unizg.hr/"
+  extraInfo: "Thesis: The Application of Crustal Models in Regional Modelling of the Earth's Gravity Field. Supervisors: Prof. Tomislav Bašić, Prof. Dimitrios Tsoulis."
+  publications:
+  - title: PhD thesis (ResearchGate)
+    url: "https://doi.org/10.13140/RG.2.2.11800.08963/2"
+- name: MSc in Geodesy and Geoinformatics
+  icon: fa-graduation-cap
+  timeframe: 2010–2012
+  institution:
+    name: University of Zagreb, Faculty of Geodesy
+    url: "https://www.geof.unizg.hr/"
+  extraInfo: "Summa cum laude (top 10% by GPA). Thesis: Topoisostatic model of the territory of the Republic of Croatia."
+- name: BSc in Geodesy and Geoinformatics
+  icon: fa-graduation-cap
+  timeframe: 2007–2010
+  institution:
+    name: University of Zagreb, Faculty of Geodesy
+    url: "https://www.geof.unizg.hr/"
+  extraInfo: "Summa cum laude (top 10% by GPA)."

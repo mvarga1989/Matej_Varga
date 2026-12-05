@@ -1,0 +1,102 @@
+section:
+  name: Projekte
+  id: projects
+  enable: true
+  weight: 5
+  showOnNavbar: true
+
+buttons:
+- name: Alle
+  filter: "all"
+- name: Praxis und Beratung
+  filter: "praxis"
+- name: Forschung
+  filter: "forschung"
+- name: Netzwerke
+  filter: "netzwerke"
+
+projects:
+- name: 3D-Modellgalerie (Beispiele)
+  role: Interaktive 3D-Modelle
+  timeline: "seit 2024"
+  url: "/scanbim/#3d-models"
+  target: self
+  image: images/projects/scanbim_3dmodels.jpg
+  summary: Interaktive 3D-Modelle aus Laserscanning und Drohnenphotogrammetrie, direkt im Browser.
+  tags: ["praxis"]
+- name: BIM-Viewer (Beispiele)
+  role: Interaktive BIM-Modelle
+  timeline: "seit 2024"
+  url: "/scanbim/#bim-models"
+  target: self
+  image: images/projects/scanbim_bimmodels.jpg
+  summary: Scan-to-BIM-Beispielmodelle von Gebäuden, Wohnhäusern und einem Schulhaus, direkt im Browser.
+  tags: ["praxis"]
+- name: Geodätische Infrastruktur für den Future Circular Collider des CERN
+  role: Hauptberater
+  timeline: "2020 – 2026"
+  url: "https://fcc.web.cern.ch/"
+  summary: Koordinatenbezugssysteme, Oberflächen-Referenznetz, Lageübertragung in den Tunnel, Schnittstelle zum bautechnischen Monitoring und Kalibrierung geodätischer Instrumente. Das CERN hat alle fünf Konzepte in der Praxis umgesetzt.
+  tags: ["praxis"]
+- name: Oberflächenkinematik im FCC-Gebiet
+  role: Hauptberater
+  timeline: "2024 – 2026"
+  summary: Beurteilung von Bodenbewegungen aus Altdaten und hochpräzise GNSS-Auswertung mehrerer Kampagnen.
+  tags: ["praxis"]
+- name: Nationales geomagnetisches Netz der Schweiz
+  role: Projektleiter und Hauptberater
+  timeline: "2022 – 2023"
+  summary: Konzept und Spezifikation des nationalen geomagnetischen Netzes für swisstopo (Bericht CH-GEOMAG-1).
+  tags: ["praxis"]
+- name: Mobile Mapping mit E-Scooter und iPhone
+  role: Initiant und Projektleiter
+  timeline: "2024 – 2025"
+  summary: Kostengünstiges Mobile-Mapping-System für die Stadt Zürich, entworfen, gebaut und im Strassenraum evaluiert.
+  tags: ["praxis","forschung"]
+- name: GNSS-Navigation mit Smartphones im urbanen Raum
+  role: Projektleiter
+  timeline: "2024"
+  summary: Machine Learning und Factor-Graph-Optimierung für robuste Positionierung bei abgeschatteten oder reflektierten Signalen.
+  tags: ["forschung"]
+- name: Baustellenverfolgung mit digitalen Zwillingen
+  role: Idee und Projektleitung
+  timeline: "2025 – 2026"
+  summary: Virtueller Rundgang mit KI-segmentierten Änderungen für ETH Future of Construction.
+  tags: ["forschung"]
+- name: 3D-Modelle der Kathedrale Lausanne und der Kreuzkirche
+  role: Projektleiter
+  timeline: "2024"
+  summary: Laserscanning und detaillierte 3D-Modelle zur Dokumentation von Kulturerbe, inklusive einer Extended-Reality-Anwendung.
+  tags: ["forschung"]
+- name: CroCoord v1.0
+  role: Anforderungen und Begleitung der Entwicklung
+  timeline: "2020"
+  summary: Android-App für 3D-PPP-Multi-GNSS-Positionierung mit Smartphones nahezu in Echtzeit.
+  tags: ["forschung"]
+- name: Geoidmodelle für die Alpen, das Mittelmeer und Colorado
+  role: Forscher
+  timeline: "2015 – 2025"
+  summary: European Alps Geoid, Geomed-2 und das 1-cm-Geoid-Experiment Colorado.
+  tags: ["forschung"]
+- name: CROPOS nach dem Erdbeben von Petrinja
+  role: Forscher
+  timeline: "2021 – 2023"
+  summary: Koseismische Verschiebungen aus Sentinel-1 und GNSS sowie die Resilienz des kroatischen Positionierungsdienstes.
+  tags: ["forschung"]
+- name: AEC&I Business Community
+  role: Gründer
+  timeline: "seit 2025"
+  url: "https://aeci.ch"
+  summary: Networking-Anlässe für Gründerinnen, Gründer und Fachleute aus Architektur, Ingenieurwesen, Bau und Investment in der Schweiz; 20 Anlässe, 200 Mitglieder, Partner und Sponsoren.
+  tags: ["netzwerke"]
+- name: Zajedno.CH
+  role: Gründer
+  timeline: "seit 2024"
+  summary: Business-Community für Fachleute in der Schweiz mit Wurzeln im Westbalkan; 30 Anlässe, mehr als 500 Teilnehmende.
+  tags: ["netzwerke"]
+- name: Geospatial Engineering Academy
+  role: Gründer
+  timeline: "seit 2025"
+  url: "https://gea.scanbim.ch"
+  summary: Online-Weiterbildung für Fachleute aus Geomatik und Vermessung.
+  tags: ["netzwerke"]

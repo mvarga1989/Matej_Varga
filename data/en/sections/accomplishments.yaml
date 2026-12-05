@@ -1,0 +1,25 @@
+section:
+  name: Awards
+  id: accomplishments
+  enable: true
+  weight: 12
+  showOnNavbar: true
+
+accomplishments:
+- name: Academic mobility grant
+  timeline: "2017, 2018"
+  organization:
+    name: Ministry of Science, Education and Sports, Republic of Croatia
+  courseOverview: Research visits to the Institut für Erdmessung, Leibniz Universität Hannover (2017) and the University of West Bohemia, Plzeň (2018).
+- name: Academic award
+  timeline: "2017"
+  organization:
+    name: Almae Matris Alumni Croaticae, University College London
+- name: Army cadet force scholarship
+  timeline: "2011 – 2012"
+  organization:
+    name: Ministry of Defence, Republic of Croatia
+- name: Scholarship for excellent students (top 10%)
+  timeline: "2007 – 2012"
+  organization:
+    name: Ministry of Science, Education and Sports, Republic of Croatia

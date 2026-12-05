@@ -1,0 +1,33 @@
+copyright: © 2026 Matej Varga.
+description: Matej Varga – Geodät, Data Scientist und Business Developer in Zürich. GNSS, Ingenieurvermessung, Laserscanning, Datenanalyse und Business Networking; Projekte für das CERN, swisstopo und die Stadt Zürich.
+customMenus:
+- name: Beratung
+  url: /consultancy/
+  hideFromNavbar: false
+  showOnFooter: true
+- name: Business
+  url: /business-development/
+  hideFromNavbar: false
+  showOnFooter: true
+- name: Networking
+  url: /business-networking/
+  hideFromNavbar: false
+  showOnFooter: true
+- name: Lehre
+  url: /teaching/
+  hideFromNavbar: false
+  showOnFooter: true
+- name: Betreuung
+  url: /supervision/
+  hideFromNavbar: false
+  showOnFooter: true
+- name: Publikationen
+  url: /publications/
+  hideFromNavbar: false
+  showOnFooter: true
+openGraph:
+  title: Matej Varga
+  type: website
+  description: Geodät, Data Scientist und Business Developer in Zürich. GNSS, Laserscanning, Datenanalyse und Business Networking.
+  image: images/author/matej.png
+  url: https://mvarga1989.github.io/Matej_Varga/de/

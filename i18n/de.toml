@@ -1,0 +1,83 @@
+# German overrides for strings the Toha theme leaves in English
+[home]
+other = "Startseite"
+[navigation]
+other = "Navigation"
+[project_details]
+other = "Details"
+[skill_details_view]
+other = "Details ansehen"
+[skill_details_close]
+other = "Details schliessen"
+[code_block_copy]
+other = "Kopieren"
+[code_block_copied]
+other = "Kopiert!"
+[portfolio_navigation]
+other = "Bereiche"
+[portfolio_section_label]
+other = "Bereich"
+[portfolio_currently]
+other = "Aktuell"
+[portfolio_full_timeline]
+other = "Gesamter Werdegang"
+[portfolio_contributions]
+other = "Wichtigste Beiträge"
+[portfolio_soft_skills]
+other = "Soft Skills"
+[portfolio_certifications]
+other = "Zertifikate"
+[portfolio_verified]
+other = "Verifiziertes Zertifikat"
+[portfolio_verified_on]
+other = "Verifiziert auf {{ .Issuer }}"
+[portfolio_authors]
+other = "Autoren"
+[portfolio_abstract]
+other = "Zusammenfassung"
+[portfolio_topics]
+other = "Themen"
+[portfolio_paper_link]
+other = "Zum Artikel"
+[portfolio_preview]
+other = "Vorschau"
+[portfolio_previous_slide]
+other = "Vorherige"
+[portfolio_next_slide]
+other = "Nächste"
+[portfolio_close_dialog]
+other = "Schliessen"
+[portfolio_social_profiles]
+other = "Profile"
+[portfolio_filter_skills]
+other = "Kompetenzen filtern"
+[portfolio_filter_projects]
+other = "Projekte filtern"
+[portfolio_filter_publications]
+other = "Publikationen filtern"
+[portfolio_website]
+other = "Website"
+[portfolio_view_post]
+other = "Ansehen"
+[portfolio_back_to_top]
+other = "Nach oben"
+[portfolio_experience_highlights]
+other = "Berufserfahrung"
+[portfolio_project_highlights]
+other = "Projekte"
+[portfolio_cert_highlights]
+other = "Zertifikate"
+[portfolio_pub_highlights]
+other = "Publikationen"
+[portfolio_skill_highlights]
+other = "Kompetenzen"
+[portfolio_highlights_label]
+other = "Kennzahlen"
+[portfolio_timeline_companies]
+other = "{{ .Count }} Arbeitgeber"
+[portfolio_positions_count]
+other = "{{ .Count }} Funktionen"
+[portfolio_filter_status]
+other = "{{ .Count }} Einträge für {{ .Filter }}"
+[contact_me]
+other = "Kontakt"

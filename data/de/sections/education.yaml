@@ -1,0 +1,33 @@
+section:
+  name: Ausbildung
+  id: education
+  template: sections/education.html
+  enable: true
+  weight: 4
+  showOnNavbar: true
+
+degrees:
+- name: Doktorat in Geodäsie
+  icon: fa-microscope
+  timeframe: 2012–2018
+  institution:
+    name: Universität Zagreb, Geodätische Fakultät
+    url: "https://www.geof.unizg.hr/"
+  extraInfo: "Dissertation: The Application of Crustal Models in Regional Modelling of the Earth's Gravity Field. Betreuer: Prof. Tomislav Bašić, Prof. Dimitrios Tsoulis."
+  publications:
+  - title: Dissertation (ResearchGate)
+    url: "https://doi.org/10.13140/RG.2.2.11800.08963/2"
+- name: MSc in Geodäsie und Geoinformatik
+  icon: fa-graduation-cap
+  timeframe: 2010–2012
+  institution:
+    name: Universität Zagreb, Geodätische Fakultät
+    url: "https://www.geof.unizg.hr/"
+  extraInfo: "Summa cum laude (beste 10 % nach Notendurchschnitt). Masterarbeit: Topoisostatisches Modell des Gebiets der Republik Kroatien."
+- name: BSc in Geodäsie und Geoinformatik
+  icon: fa-graduation-cap
+  timeframe: 2007–2010
+  institution:
+    name: Universität Zagreb, Geodätische Fakultät
+    url: "https://www.geof.unizg.hr/"
+  extraInfo: "Summa cum laude (beste 10 % nach Notendurchschnitt)."

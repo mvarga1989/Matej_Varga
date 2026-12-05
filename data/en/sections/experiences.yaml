@@ -1,0 +1,52 @@
+section:
+  name: Experiences
+  id: experiences
+  enable: true
+  weight: 3
+  showOnNavbar: true
+
+experiences:
+- company:
+    name: University North
+    url: "https://www.unin.hr/"
+    location: Varaždin, Croatia
+    overview: Public university in northern Croatia.
+  positions:
+  - designation: Visiting Assistant Professor
+    start: Dec 2025
+    responsibilities:
+    - Lectures for students once or twice a year.
+
+- company:
+    name: ETH Zurich, Institute of Geodesy and Photogrammetry
+    url: "https://gseg.igp.ethz.ch/"
+    location: Zurich
+    overview: Group of Geosensors and Engineering Geodesy (Prof. Dr. Andreas Wieser).
+  positions:
+  - designation: Senior Scientific Assistant and Lecturer
+    start: 2021
+    end: Jan 2026
+    responsibilities:
+    - "Principal consultant for two CERN mandates on the Future Circular Collider: five technical reports, all applied by CERN in practice."
+    - Concept of the Swiss national geomagnetic network for swisstopo.
+    - Evaluation of an e-scooter and iPhone mobile mapping system for the City of Zurich.
+    - Teaching engineering geodesy and geospatial reference systems; supervision of BSc and MSc theses.
+
+- company:
+    name: University of Zagreb, Faculty of Geodesy
+    url: "https://www.geof.unizg.hr/"
+    location: Zagreb, Croatia
+    overview: Research and teaching in physical, satellite and geometrical geodesy.
+  positions:
+  - designation: Postdoctoral Researcher
+    start: 2018
+    end: 2021
+    responsibilities:
+    - Gravity field and geoid modelling, GNSS analysis after the 2020 Petrinja earthquake.
+    - Teaching and national geomagnetic field campaigns.
+  - designation: Research and Teaching Assistant (PhD student)
+    start: 2012
+    end: 2018
+    responsibilities:
+    - PhD on crustal models in regional gravity field modelling.
+    - Teaching physical, satellite and geometrical geodesy; field campaigns with more than 100 participants.

@@ -14,6 +14,16 @@ if errorlevel 1 (
 )
 
 echo [1/4] Provjera izgradnje s Hugom ...
+if not exist "node_modules\" (
+  where npm >nul 2>&1
+  if errorlevel 1 (
+    echo GRESKA: Node.js / npm nije instaliran. Instaliraj ga s https://nodejs.org pa pokreni ponovno.
+    goto :kraj
+  )
+  echo   Instaliram npm pakete teme (samo prvi put^) ...
+  call npm install --no-fund --no-audit
+)
+set "PATH=%~dp0node_modules\.bin;%PATH%"
 where hugo >nul 2>&1
 if errorlevel 1 (
   echo   Hugo nije pronaden, preskacem provjeru.

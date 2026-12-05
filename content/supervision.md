@@ -1,6 +1,14 @@
-+++
-title = "Supervision of students and researchers"
-+++
+---
+translationKey: supervision
+title: "Supervision of students"
+description: "19 supervised BSc and MSc theses and student projects at ETH Zurich and the University of Zagreb in GNSS, laser scanning, geoid modelling and 3D modelling."
+date: 2026-12-04
+hero: /images/site/background.jpg
+menu:
+  sidebar:
+    name: Supervision of students
+    identifier: supervision
+---
 
 At ETH Zurich and the University of Zagreb I supervised **19 BSc and MSc theses and student projects**, on topics ranging from GNSS smartphone navigation and terrestrial laser scanner testing to geoid modelling and 3D models of cultural heritage sites.
 

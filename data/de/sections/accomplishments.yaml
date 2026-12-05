@@ -1,0 +1,25 @@
+section:
+  name: Auszeichnungen
+  id: accomplishments
+  enable: true
+  weight: 12
+  showOnNavbar: true
+
+accomplishments:
+- name: Stipendium für akademische Mobilität
+  timeline: "2017, 2018"
+  organization:
+    name: Ministerium für Wissenschaft, Bildung und Sport, Republik Kroatien
+  courseOverview: Forschungsaufenthalte am Institut für Erdmessung der Leibniz Universität Hannover (2017) und an der Westböhmischen Universität Pilsen (2018).
+- name: Akademische Auszeichnung
+  timeline: "2017"
+  organization:
+    name: Almae Matris Alumni Croaticae, University College London
+- name: Stipendium für Offiziersanwärter
+  timeline: "2011 – 2012"
+  organization:
+    name: Verteidigungsministerium, Republik Kroatien
+- name: Stipendium für hervorragende Studierende (beste 10 %)
+  timeline: "2007 – 2012"
+  organization:
+    name: Ministerium für Wissenschaft, Bildung und Sport, Republik Kroatien

@@ -1,0 +1,52 @@
+section:
+  name: Berufserfahrung
+  id: experiences
+  enable: true
+  weight: 3
+  showOnNavbar: true
+
+experiences:
+- company:
+    name: University North
+    url: "https://www.unin.hr/"
+    location: Varaždin, Kroatien
+    overview: Öffentliche Universität in Nordkroatien.
+  positions:
+  - designation: Gastdozent (Visiting Assistant Professor)
+    start: Dez. 2025
+    responsibilities:
+    - Vorlesungen für Studierende ein- bis zweimal pro Jahr.
+
+- company:
+    name: ETH Zürich, Institut für Geodäsie und Photogrammetrie
+    url: "https://gseg.igp.ethz.ch/"
+    location: Zürich
+    overview: Professur für Geosensorik und Ingenieurgeodäsie (Prof. Dr. Andreas Wieser).
+  positions:
+  - designation: Wissenschaftlicher Oberassistent und Dozent
+    start: 2021
+    end: Jan. 2026
+    responsibilities:
+    - "Hauptberater in zwei CERN-Mandaten zum Future Circular Collider: fünf technische Berichte, die das CERN alle in der Praxis umgesetzt hat."
+    - Konzept des nationalen geomagnetischen Netzes der Schweiz für swisstopo.
+    - Evaluation eines Mobile-Mapping-Systems mit E-Scooter und iPhone für die Stadt Zürich.
+    - Lehre in Ingenieurgeodäsie und geodätischen Bezugssystemen; Betreuung von BSc- und MSc-Arbeiten.
+
+- company:
+    name: Universität Zagreb, Geodätische Fakultät
+    url: "https://www.geof.unizg.hr/"
+    location: Zagreb, Kroatien
+    overview: Forschung und Lehre in physikalischer Geodäsie, Satellitengeodäsie und geometrischer Geodäsie.
+  positions:
+  - designation: Postdoktorand
+    start: 2018
+    end: 2021
+    responsibilities:
+    - Schwerefeld- und Geoidmodellierung, GNSS-Analyse nach dem Erdbeben von Petrinja 2020.
+    - Lehre und nationale geomagnetische Messkampagnen.
+  - designation: Wissenschaftlicher Assistent (Doktorand)
+    start: 2012
+    end: 2018
+    responsibilities:
+    - Dissertation über Krustenmodelle in der regionalen Schwerefeldmodellierung.
+    - Lehre in physikalischer Geodäsie, Satellitengeodäsie und geometrischer Geodäsie; Feldkampagnen mit mehr als 100 Teilnehmenden.

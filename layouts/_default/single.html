@@ -1,0 +1,82 @@
+{{- $page := . -}}
+{{- $config := $page.Site.Params.features.portfolio.modern | default dict -}}
+{{- $navLayout := $config.navigation | default "bar" -}}
+{{- $heroStyle := "photo" -}}
+{{- with $config.hero }}{{ with .style }}{{ $heroStyle = . }}{{ end }}{{ end -}}
+
+{{- $bgLight := $page.Params.hero | default site.Params.background | default "/images/default-background.jpg" -}}
+{{- $bgDark := site.Params.darkBackground | default "" -}}
+{{- $bgLightRes := resources.Get $bgLight -}}
+{{- $bgDarkRes := false -}}
+{{- with $bgDark }}{{ $bgDarkRes = resources.Get . }}{{ end -}}
+{{- if and $bgLightRes (ne $bgLightRes.MediaType.SubType "svg") }}{{ $bgLightRes = $bgLightRes.Resize "1600x" }}{{ end -}}
+{{- if and $bgDarkRes (ne $bgDarkRes.MediaType.SubType "svg") }}{{ $bgDarkRes = $bgDarkRes.Resize "1600x" }}{{ end -}}
+
+{{- $headings := slice -}}
+{{- range $page.Fragments.Headings -}}
+  {{- range .Headings -}}
+    {{- if and .ID .Title -}}
+      {{- $headings = $headings | append (dict "id" .ID "title" .Title) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+<!DOCTYPE html>
+<html lang="{{ $page.Site.Language.Locale | default $page.Site.Language.Lang }}" class="portfolio-modern-root" data-layout="{{ $navLayout }}" data-hero="{{ $heroStyle }}">
+{{ partial "portfolio/modern/head.html" (dict "page" $page "sections" slice) }}
+<body class="portfolio-modern min-h-screen bg-background text-foreground antialiased" x-data="modernShell">
+<a class="docs-skip-link" href="#main-content">{{ i18n "docs_skip_content" }}</a>
+
+{{ partial "portfolio/modern/header.html" (dict "page" $page "sections" slice) }}
+
+<section class="blog-hero subpage-hero{{ if $bgDarkRes }} has-dark-hero{{ end }}" id="home" aria-labelledby="hero-title">
+  {{- if eq $heroStyle "photo" -}}
+    {{- with $bgLightRes }}<img class="blog-hero-image blog-hero-image--light" src="{{ .RelPermalink }}" alt="" fetchpriority="high">{{ end -}}
+    {{- with $bgDarkRes }}<img class="blog-hero-image blog-hero-image--dark" src="{{ .RelPermalink }}" alt="" fetchpriority="high">{{ end -}}
+    {{- if or $bgLightRes $bgDarkRes }}<div class="blog-hero-shade" aria-hidden="true"></div>{{ end -}}
+  {{- end -}}
+  <div class="hero-inner">
+    <h1 class="hero-title" id="hero-title">{{ $page.Title }}</h1>
+    {{- with $page.Description -}}
+    <p class="hero-summary">{{ . }}</p>
+    {{- end -}}
+  </div>
+</section>
+
+{{- if gt (len $headings) 1 -}}
+<nav class="portfolio-topic-nav" aria-label="{{ i18n "toc_heading" }}">
+  <details class="topic-mobile" id="topic-mobile" data-portfolio-disclosure>
+    <summary>
+      <span>{{ i18n "portfolio_section_label" }}: <strong id="mobile-active-label">{{ (index $headings 0).title }}</strong></span>
+      {{ partial "components/icon.html" (dict "name" "chevron-down" "class" "topic-chevron size-4") }}
+    </summary>
+    <ul class="topic-mobile-list">
+      {{- range $idx, $h := $headings -}}
+      <li><a href="#{{ $h.id }}" data-spy="{{ $h.id }}"{{ if eq $idx 0 }} aria-current="location"{{ end }}>{{ $h.title }}</a></li>
+      {{- end -}}
+    </ul>
+  </details>
+  <div class="topic-desktop">
+    {{- range $idx, $h := $headings -}}
+    <a class="topic-link" href="#{{ $h.id }}" data-spy="{{ $h.id }}"{{ if eq $idx 0 }} aria-current="location"{{ end }}>{{ $h.title }}</a>
+    {{- end -}}
+  </div>
+</nav>
+{{- end -}}
+
+<div class="portfolio-shell">
+  <main id="main-content" tabindex="-1">
+    <section class="section-band">
+      <div class="section-inner">
+        <article class="docs-prose subpage-article">
+          {{ $page.Content }}
+        </article>
+      </div>
+    </section>
+  </main>
+</div>
+
+{{ partial "portfolio/modern/footer.html" $page }}
+
+</body>
+</html>

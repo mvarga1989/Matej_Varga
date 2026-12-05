@@ -1,0 +1,47 @@
+# Dr. Matej Varga (MSc, PhD)
+
+> Geodesist, Data Scientist & Business Developer based in Zurich, Switzerland.
+
+## Overview
+
+Matej Varga is a geodesist and geomatics engineer based in Zurich, combining engineering surveying and geodesy, data science and analytics (Python, SQL, machine learning), and B2B business development. He is the founder of the AEC&I Business Community and Zajedno.CH (combined reach of ~800 professionals, founders and executives in Switzerland) and Visiting Assistant Professor at University North.
+
+From 2021 to January 2026 he was a Senior Scientific Assistant and Lecturer at ETH Zurich (Institute of Geodesy and Photogrammetry), where he led consultancy mandates for CERN (Future Circular Collider), swisstopo (Swiss national geomagnetic network) and the City of Zurich (mobile mapping). From 2012 to 2021 he worked at the Faculty of Geodesy, University of Zagreb.
+
+## Key Metrics & Credentials
+
+- PhD & MSc in Geodesy and Geoinformatics (University of Zagreb)
+- 17 peer-reviewed journal articles, h-index 13, 650+ citations
+- 19 supervised BSc and MSc theses (ETH Zurich & University of Zagreb)
+- 800+ professionals across founded business networks (AEC&I, Zajedno.CH)
+
+## Website Sections (English)
+
+- [Home](https://mvarga1989.github.io/Matej_Varga/): Overview, skills, experience, education, projects, publications and awards
+- [Industry & Consultancy](https://mvarga1989.github.io/Matej_Varga/consultancy/): Consultancy mandates for CERN (FCC), swisstopo and City of Zurich
+- [Business Development](https://mvarga1989.github.io/Matej_Varga/business-development/): B2B client acquisition, AEC market networks and knowledge transfer
+- [Business Networking](https://mvarga1989.github.io/Matej_Varga/business-networking/): AEC&I Business Community and Zajedno.CH in Zurich
+- [Teaching](https://mvarga1989.github.io/Matej_Varga/teaching/): University teaching at ETH Zurich, University of Zagreb and University North; Geospatial Engineering Academy
+- [Supervision](https://mvarga1989.github.io/Matej_Varga/supervision/): 19 supervised BSc and MSc theses and student projects
+- [Publications](https://mvarga1989.github.io/Matej_Varga/publications/): Books, CERN & swisstopo technical reports, peer-reviewed journal articles and conference papers
+- [3D & BIM Model Examples](https://mvarga1989.github.io/Matej_Varga/scanbim/): Interactive 3D point cloud, mesh and Scan-to-BIM sample galleries
+
+## Website Sections (Deutsch)
+
+- [Startseite (DE)](https://mvarga1989.github.io/Matej_Varga/de/)
+- [Praxis und Beratung](https://mvarga1989.github.io/Matej_Varga/de/consultancy/)
+- [Business Development](https://mvarga1989.github.io/Matej_Varga/de/business-development/)
+- [Business Networking](https://mvarga1989.github.io/Matej_Varga/de/business-networking/)
+- [Lehre](https://mvarga1989.github.io/Matej_Varga/de/teaching/)
+- [Betreuung](https://mvarga1989.github.io/Matej_Varga/de/supervision/)
+- [Publikationen](https://mvarga1989.github.io/Matej_Varga/de/publications/)
+- [3D- und BIM-Modellbeispiele](https://mvarga1989.github.io/Matej_Varga/de/scanbim/)
+
+## Verified External Profiles
+
+- LinkedIn: https://www.linkedin.com/in/vargamatej/
+- ORCID: https://orcid.org/0000-0002-3453-169X
+- Google Scholar: https://scholar.google.com/citations?user=2W9hgJ8AAAAJ
+- ResearchGate: https://www.researchgate.net/profile/Matej-Varga
+- GitHub: https://github.com/mvarga1989
+- Contact: mvarga1989@gmail.com
