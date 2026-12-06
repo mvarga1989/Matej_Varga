@@ -1,12 +1,12 @@
 # Dr. Matej Varga (MSc, PhD)
 
-> Geodesist, Data Scientist & Business Developer based in Zurich, Switzerland.
+> Geodesist & Geomatics Engineer in Zurich, Switzerland (ETH Zurich, CERN) — Engineering Surveying, Project Management & Consultancy, and Geospatial Data Science.
 
 ## Overview
 
-Matej Varga is a geodesist and geomatics engineer based in Zurich, combining engineering surveying and geodesy, data science and analytics (Python, SQL, machine learning), and B2B business development. He is the founder of the AEC&I Business Community and Zajedno.CH (combined reach of ~800 professionals, founders and executives in Switzerland) and Visiting Assistant Professor at University North.
+Matej Varga is a geodesist and geomatics engineer based in Zurich, focusing on engineering surveying, GNSS, 3D laser scanning and geodetic reference systems, combined with project management, technical consultancy and geospatial data science.
 
-From 2021 to January 2026 he was a Senior Scientific Assistant and Lecturer at ETH Zurich (Institute of Geodesy and Photogrammetry), where he led consultancy mandates for CERN (Future Circular Collider), swisstopo (Swiss national geomagnetic network) and the City of Zurich (mobile mapping). From 2012 to 2021 he worked at the Faculty of Geodesy, University of Zagreb.
+From 2021 to January 2026 he was a Senior Scientific Assistant and Lecturer at ETH Zurich (Institute of Geodesy and Photogrammetry), where he served as principal consultant for CERN (Future Circular Collider — 5 technical reports applied in practice and 3 monitoring reports) and led consultancy and research projects for swisstopo (Swiss national geomagnetic network) and the City of Zurich (mobile mapping). From 2012 to 2021 he worked at the Faculty of Geodesy, University of Zagreb, and since December 2025 he has been a Visiting Assistant Professor at University North. He is also the founder of the AEC&I Business Community and Zajedno.CH (~800 professionals in Switzerland).
 
 ## Key Metrics & Credentials
 

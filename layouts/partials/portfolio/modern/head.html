@@ -12,9 +12,9 @@
 {{- $pageTitle := $page.Site.Title -}}
 {{- if $page.IsHome -}}
   {{- if eq $page.Language.Lang "de" -}}
-    {{- $pageTitle = printf "%s – Geodät, Data Scientist & Business Developer (Zürich)" $page.Site.Title -}}
+    {{- $pageTitle = printf "%s – Geodät & Geomatikingenieur | Beratung & Data Science (Zürich)" $page.Site.Title -}}
   {{- else -}}
-    {{- $pageTitle = printf "%s – Geodesist, Data Scientist & Business Developer (Zurich)" $page.Site.Title -}}
+    {{- $pageTitle = printf "%s – Geodesist & Geomatics Engineer | Consultancy & Data Science (Zurich)" $page.Site.Title -}}
   {{- end -}}
 {{- else if $page.Title -}}
   {{- $pageTitle = printf "%s | %s" $page.Title $page.Site.Title -}}
@@ -57,6 +57,19 @@
   {{- end -}}
   {{- with $twImage -}}
   <meta name="twitter:image" content="{{ partial "helpers/get-image-url.html" (dict "context" $page "path" .) }}">
+  {{- end -}}
+  {{- if and (not $page.Params.noindex) (ne $page.Type "search") -}}
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  {{- end -}}
+  {{- with site.Params.seo.googleSiteVerification -}}
+  <meta name="google-site-verification" content="{{ . }}">
+  {{- end -}}
+  {{- with (index hugo.Data $page.Language.Lang).sections.about.socialLinks -}}
+    {{- range . -}}
+      {{- if and .url (findRE `(?i)^https?://` .url) -}}
+  <link rel="me" href="{{ .url }}">
+      {{- end -}}
+    {{- end -}}
   {{- end -}}
   {{ partial "robots.html" $page }}
   {{ partial "structured-data.html" $page }}

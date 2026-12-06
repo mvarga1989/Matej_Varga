@@ -99,8 +99,8 @@ enableRobotsTXT: true
 
 # Configure sitemap
 sitemap:
-  changefreq: monthly
-  priority: 0.5
+  changefreq: weekly
+  priority: 0.8
   filename: sitemap.xml
   disable: false
 

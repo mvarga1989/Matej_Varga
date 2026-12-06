@@ -1,5 +1,5 @@
 copyright: © 2026 Matej Varga.
-description: Matej Varga – geodesist, data scientist and business developer in Zurich. GNSS, engineering surveying, laser scanning, data analytics and business networking; projects for CERN, swisstopo and the City of Zurich.
+description: Matej Varga – Geodesist and Geomatics Engineer in Zurich (ETH Zurich, CERN). Engineering surveying, GNSS, 3D laser scanning, project management, consultancy and geospatial data science.
 customMenus:
 - name: Consultancy
   url: /consultancy/
@@ -28,6 +28,6 @@ customMenus:
 openGraph:
   title: Matej Varga
   type: website
-  description: Geodesist, data scientist and business developer in Zurich. GNSS, laser scanning, data analytics and business networking.
+  description: Geodesist and Geomatics Engineer in Zurich (ETH Zurich, CERN). Engineering surveying, GNSS, 3D laser scanning, project management, consultancy and geospatial data science.
   image: images/author/matej.png
   url: https://mvarga1989.github.io/Matej_Varga/

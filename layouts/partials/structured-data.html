@@ -9,7 +9,9 @@
 {{- $siteDesc := site.Params.description -}}
 {{- with $data.site }}{{ with .description }}{{ $siteDesc = . }}{{ end }}{{ end -}}
 
-{{- $person := dict "@type" "Person" "name" $author.name "url" site.Home.Permalink -}}
+{{- $personID := printf "%s#person" site.Home.Permalink -}}
+{{- $websiteID := printf "%s#website" site.Home.Permalink -}}
+{{- $person := dict "@type" "Person" "@id" $personID "name" $author.name "url" site.Home.Permalink "mainEntityOfPage" site.Home.Permalink -}}
 {{- with $author.image -}}
   {{- $image := partial "helpers/get-image-url.html" (dict "context" $ "path" .) -}}
   {{- $person = merge $person (dict "image" $image) -}}
@@ -50,12 +52,25 @@
 {{- if .IsHome -}}
   {{- $website := dict
         "@type" "WebSite"
+        "@id" $websiteID
         "name" site.Title
         "url" .Permalink
         "inLanguage" (site.Language.Locale | default site.Language.Lang)
+        "author" (dict "@id" $personID)
   -}}
   {{- with $siteDesc }}{{ $website = merge $website (dict "description" .) }}{{ end -}}
-  {{- $graph := slice $website -}}
+  {{- $profilePage := dict
+        "@type" "ProfilePage"
+        "@id" (printf "%s#profilepage" .Permalink)
+        "url" .Permalink
+        "name" (printf "%s – Official Homepage" $author.name)
+        "inLanguage" (site.Language.Locale | default site.Language.Lang)
+        "isPartOf" (dict "@id" $websiteID)
+        "mainEntity" (dict "@id" $personID)
+        "dateModified" (now.Format "2006-01-02")
+  -}}
+  {{- with $siteDesc }}{{ $profilePage = merge $profilePage (dict "description" .) }}{{ end -}}
+  {{- $graph := slice $website $profilePage -}}
   {{- if $author.name }}{{ $graph = $graph | append $person }}{{ end -}}
 
   {{- with $sections -}}

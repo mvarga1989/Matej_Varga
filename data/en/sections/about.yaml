@@ -6,12 +6,11 @@ section:
   showOnNavbar: true
   template: sections/about.html
 
-designation: Geodesist, Data Scientist & Business Developer (MSc, PhD)
+designation: Geodesist & Geomatics Engineer (MSc, PhD) · Consultancy & Data Science
 
-summary: 'I am a geodesist and geomatics engineer based in Zurich, and my work brings together three fields: engineering surveying and geodesy, data science and analytics, and business development. I analyse GNSS, point cloud and monitoring data with Python, SQL and machine learning, and I win and look after clients myself, from the first contact to the contract. As founder of AEC&I and Zajedno.CH I have built a network of about 800 professionals, including founders and executives.
+summary: 'I am a geodesist and geomatics engineer based in Zurich, focusing on engineering surveying, GNSS, 3D laser scanning and geodetic reference systems, combined with project management, technical consultancy and geospatial data science.
 
-
- From 2021 to January 2026 I was a senior scientific assistant and lecturer at [ETH Zurich](https://igp.ethz.ch/), where I led consultancy projects for [CERN](https://home.cern/) and [swisstopo](https://www.swisstopo.admin.ch/en) and a mobile mapping project for the City of Zurich. Before that I worked at the Faculty of Geodesy, University of Zagreb (2012–2021). Since December 2025 I have been a visiting assistant professor at University North.'
+ From 2021 to January 2026 I was a Senior Scientific Assistant and Lecturer at [ETH Zurich](https://igp.ethz.ch/), where I served as principal consultant for [CERN](https://home.cern/) (Future Circular Collider) and led consultancy and research projects for [swisstopo](https://www.swisstopo.admin.ch/en) and the City of Zurich. Before that I worked at the Faculty of Geodesy, University of Zagreb (2012–2021), and since December 2025 I have been a Visiting Assistant Professor at University North.'
 
 socialLinks:
 - name: Email
@@ -45,7 +44,7 @@ highlights:
 - value: "19"
   label: Supervised BSc & MSc theses
   sub: ETH Zurich & Univ. of Zagreb
-  href: "/supervision/"
+  href: "supervision/"
 - value: "800"
   label: Professionals in my network
   sub: AEC&I and Zajedno.CH
